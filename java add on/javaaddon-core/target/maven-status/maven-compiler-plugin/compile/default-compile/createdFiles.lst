@@ -1,0 +1,7 @@
+org\qualitified\addons\SendFileToChatbot.class
+org\qualitified\addons\ChatbotFileOnlyClient.class
+org\qualitified\addons\CallChatbot.class
+org\qualitified\addons\ChatbotClientException.class
+org\qualitified\addons\AskResult.class
+org\qualitified\addons\LoadFileResult.class
+org\qualitified\addons\package-info.class

@@ -1,0 +1,686 @@
+13:22:22,578 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.osgi.app
+13:22:22,601 INFO  [OSGIRuntimeTestActivator] Starting Runtime Activator
+13:22:22,664 INFO  [JavaUtilLoggingHelper] Redirecting java.util.logging to Apache Log4j, threshold is INFO
+13:22:22,665 INFO  [AbstractRuntimeService] Starting Nuxeo Runtime service: OSGi NXRuntime; version: 1.4.0
+13:22:22,826 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory
+13:22:22,838 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.directory.DirectoryServiceImpl. Waiting for: [service:org.nuxeo.runtime.cluster.ClusterService, service:org.nuxeo.ecm.core.cache.CacheService]
+13:22:22,843 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.directory.GenericDirectory. Waiting for: [service:org.nuxeo.ecm.directory.DirectoryServiceImpl]
+13:22:22,853 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.directory.core.CoreDirectoryFactory. Waiting for: [service:org.nuxeo.ecm.directory.DirectoryServiceImpl]
+13:22:22,863 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.stream
+13:22:22,923 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.actions
+13:22:22,990 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.bulk.test
+13:22:22,995 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.event
+13:22:23,017 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.scheduler.SchedulerService. Waiting for: [service:org.nuxeo.runtime.cluster.ClusterService]
+13:22:23,029 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.features
+13:22:23,034 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.automation.features.operations. Waiting for: [service:org.nuxeo.ecm.core.automation.coreContrib]
+13:22:23,047 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.automation.features.bulk. Waiting for: [service:org.nuxeo.ecm.core.bulk.config]
+13:22:23,050 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.bulk
+13:22:23,065 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.metrics
+13:22:23,071 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.schema
+13:22:23,113 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.scripting
+13:22:23,126 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.automation.scripting.internals.AutomationScriptingComponent. Waiting for: [service:org.nuxeo.ecm.core.operation.OperationServiceComponent]
+13:22:23,132 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.jtajca
+13:22:23,135 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.pubsub
+13:22:23,144 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.runtime.pubsub.ClusterActionService. Waiting for: [service:org.nuxeo.runtime.cluster.ClusterService]
+13:22:23,144 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.mimetype
+13:22:23,159 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.test
+13:22:23,165 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory.types.contrib
+13:22:23,167 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory.sql
+13:22:23,174 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.directory.sql.SQLDirectoryFactory. Waiting for: [service:org.nuxeo.ecm.directory.DirectoryServiceImpl]
+13:22:23,175 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.storage
+13:22:23,182 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.core
+13:22:23,200 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.operation.OperationServiceComponent. Waiting for: [service:org.nuxeo.runtime.management.ServerLocator]
+13:22:23,210 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.commandline.executor
+13:22:23,222 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.webengine.core
+13:22:23,228 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.webengine.WebEngineComponent. Waiting for: [service:org.nuxeo.ecm.platform.ui.web.auth.service.PluggableAuthenticationService]
+13:22:23,230 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.platform.ui.web.auth.WebEngineConfig. Waiting for: [service:org.nuxeo.ecm.platform.ui.web.auth.defaultConfig, service:org.nuxeo.ecm.platform.ui.web.auth.service.PluggableAuthenticationService]
+13:22:23,232 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core
+13:22:23,240 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.repository.RepositoryServiceComponent. Waiting for: [service:org.nuxeo.runtime.cluster.ClusterService, service:org.nuxeo.ecm.core.api.repository.RepositoryManager]
+13:22:23,272 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.versioning.default-policies. Waiting for: [service:org.nuxeo.ecm.platform.el.service]
+13:22:23,300 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.storage.sql
+13:22:23,307 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.repository.RepositoryService. Waiting for: [service:org.nuxeo.ecm.core.storage.sql.RepositoryService]
+13:22:23,310 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.storage.sql.RepositoryService. Waiting for: [service:org.nuxeo.ecm.core.repository.RepositoryServiceComponent, service:org.nuxeo.ecm.core.api.repository.RepositoryManager]
+13:22:23,312 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.query
+13:22:23,315 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.convert.api
+13:22:23,315 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.directory.test
+13:22:23,316 INFO  [BundleRegistry] Registering resolved bundle: org.qualitified.addons.javaaddon-core
+13:22:23,319 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory.api
+13:22:23,323 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.cluster
+13:22:23,330 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.runtime.cluster.ClusterService. Waiting for: [service:org.nuxeo.runtime.kv.KeyValueService]
+13:22:23,331 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.api
+13:22:23,370 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.datasource
+13:22:23,374 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.convert
+13:22:23,382 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.el
+13:22:23,385 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory.sql.tests
+13:22:23,388 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.directory.test.sql. Waiting for: [service:org.nuxeo.runtime.datasource.test]
+13:22:23,389 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.query.api
+13:22:23,395 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.migration
+13:22:23,398 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.runtime.migration.MigrationService. Waiting for: [service:org.nuxeo.runtime.kv.KeyValueService]
+13:22:23,399 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.reload
+13:22:23,401 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.management
+13:22:23,405 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.runtime.management.ResourcePublisher. Waiting for: [service:org.nuxeo.runtime.management.ServerLocator]
+13:22:23,412 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.stream.test
+13:22:23,413 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.api
+13:22:23,414 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.dublincore
+13:22:23,418 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.server
+13:22:23,421 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.automation.server.AutomationServer. Waiting for: [service:org.nuxeo.ecm.automation.io.services.IOComponent]
+13:22:23,423 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.automation.server.auth.config. Waiting for: [service:org.nuxeo.ecm.platform.ui.web.auth.defaultConfig]
+13:22:23,429 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.io
+13:22:23,439 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.io.download.DownloadService. Waiting for: [service:org.nuxeo.ecm.core.transientstore.TransientStorageComponent]
+13:22:23,445 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.web.common
+13:22:23,485 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.kv
+13:22:23,491 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.convert.plugins
+13:22:23,496 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.content.template
+13:22:23,503 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.io
+13:22:23,509 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.usermanager
+13:22:23,524 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.platform.usermanager.UserManagerImpl. Waiting for: [service:org.nuxeo.ecm.core.cache.CacheService]
+13:22:23,545 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.test.repository. Waiting for: [service:org.nuxeo.runtime.datasource.test]
+13:22:23,571 INFO  [RuntimeStreamFeature] Deploying Nuxeo Stream using Mem
+13:22:23,574 INFO  [WorkManagerFeature] Deploying WorkManager using default implementation
+13:22:24,073 INFO  [VCSRepositoryFeature] Deploying a VCS repository using H2
+13:22:24,074 INFO  [DirectoryFeature] Deploying Directory using Sql
+13:22:24,095 INFO  [ComponentManagerImpl] Starting Nuxeo Components
+13:22:24,095 INFO  [ComponentManagerImpl] Instantiate components
+13:22:24,547 INFO  [ComponentManagerImpl] Activate components
+13:22:24,630 INFO  [SchemaManagerImpl] Registered schema: directory_configuration
+13:22:24,634 INFO  [SchemaManagerImpl] Registered facet: DirectoryLocalConfiguration
+13:22:24,635 INFO  [SchemaManagerImpl] Registered schema: base
+13:22:24,635 INFO  [SchemaManagerImpl] Registered schema: core-types
+13:22:24,702 INFO  [SchemaManagerImpl] Registered schema: user
+13:22:24,703 INFO  [SchemaManagerImpl] Registered schema: group
+13:22:24,703 INFO  [SchemaManagerImpl] Registered schema: vocabulary
+13:22:24,703 INFO  [SchemaManagerImpl] Registered schema: xvocabulary
+13:22:24,703 INFO  [SchemaManagerImpl] Registered schema: l10nvocabulary
+13:22:24,703 INFO  [SchemaManagerImpl] Registered schema: l10nxvocabulary
+13:22:24,703 INFO  [SchemaManagerImpl] Registered schema: documentsLists
+13:22:24,728 INFO  [SchemaManagerImpl] Registered schema: relation
+13:22:24,728 INFO  [SchemaManagerImpl] Registered schema: common
+13:22:24,728 INFO  [SchemaManagerImpl] Registered schema: dublincore
+13:22:24,729 INFO  [SchemaManagerImpl] Registered schema: uid
+13:22:24,729 INFO  [SchemaManagerImpl] Registered schema: file
+13:22:24,729 INFO  [SchemaManagerImpl] Registered schema: files
+13:22:24,729 INFO  [SchemaManagerImpl] Registered schema: note
+13:22:24,729 INFO  [SchemaManagerImpl] Registered schema: domain
+13:22:24,729 INFO  [SchemaManagerImpl] Registered schema: relatedtext
+13:22:24,729 INFO  [SchemaManagerImpl] Registered schema: publishing
+13:22:24,729 INFO  [SchemaManagerImpl] Registered schema: webcontainer
+13:22:24,729 INFO  [SchemaManagerImpl] Registered schema: collection
+13:22:24,730 INFO  [SchemaManagerImpl] Registered schema: collectionMember
+13:22:24,730 INFO  [SchemaManagerImpl] Registered global prefetch: common, dublincore
+13:22:24,730 INFO  [SchemaManagerImpl] Registered clearComplexPropertyBeforeSet: true
+13:22:24,731 INFO  [SchemaManagerImpl] Registered allowVersionWriteForDublinCore: false
+13:22:24,732 INFO  [SchemaManagerImpl] Registered facet: Folderish
+13:22:24,732 INFO  [SchemaManagerImpl] Registered facet: Orderable
+13:22:24,732 INFO  [SchemaManagerImpl] Registered facet: Versionable
+13:22:24,733 INFO  [SchemaManagerImpl] Registered facet: Downloadable
+13:22:24,733 INFO  [SchemaManagerImpl] Registered facet: Publishable
+13:22:24,733 INFO  [SchemaManagerImpl] Registered facet: PublishSpace
+13:22:24,733 INFO  [SchemaManagerImpl] Registered facet: MasterPublishSpace
+13:22:24,733 INFO  [SchemaManagerImpl] Registered facet: Commentable
+13:22:24,734 INFO  [SchemaManagerImpl] Registered facet: WebView
+13:22:24,734 INFO  [SchemaManagerImpl] Registered facet: SuperSpace
+13:22:24,734 INFO  [SchemaManagerImpl] Registered facet: HiddenInNavigation
+13:22:24,735 INFO  [SchemaManagerImpl] Registered facet: SystemDocument
+13:22:24,735 INFO  [SchemaManagerImpl] Registered facet: NotFulltextIndexable
+13:22:24,735 INFO  [SchemaManagerImpl] Registered facet: BigFolder
+13:22:24,735 INFO  [SchemaManagerImpl] Registered facet: HiddenInCreation
+13:22:24,736 INFO  [SchemaManagerImpl] Registered facet: HasRelatedText
+13:22:24,736 INFO  [SchemaManagerImpl] Registered facet: Collection
+13:22:24,736 INFO  [SchemaManagerImpl] Registered facet: NotCollectionMember
+13:22:24,736 INFO  [SchemaManagerImpl] Registered facet: CollectionMember
+13:22:24,737 INFO  [SchemaManagerImpl] Registered proxies descriptor for schemas: [collectionMember]
+13:22:24,737 INFO  [SchemaManagerImpl] Registered document type: Folder
+13:22:24,737 INFO  [SchemaManagerImpl] Registered document type: OrderedFolder
+13:22:24,739 INFO  [SchemaManagerImpl] Registered document type: HiddenFolder
+13:22:24,739 INFO  [SchemaManagerImpl] Registered document type: Root
+13:22:24,739 INFO  [SchemaManagerImpl] Registered document type: Relation
+13:22:24,739 INFO  [SchemaManagerImpl] Registered document type: Domain
+13:22:24,739 INFO  [SchemaManagerImpl] Registered document type: WorkspaceRoot
+13:22:24,739 INFO  [SchemaManagerImpl] Registered document type: Workspace
+13:22:24,739 INFO  [SchemaManagerImpl] Registered document type: TemplateRoot
+13:22:24,739 INFO  [SchemaManagerImpl] Registered document type: SectionRoot
+13:22:24,740 INFO  [SchemaManagerImpl] Registered document type: Section
+13:22:24,740 INFO  [SchemaManagerImpl] Registered document type: File
+13:22:24,740 INFO  [SchemaManagerImpl] Registered document type: Note
+13:22:24,740 INFO  [SchemaManagerImpl] Registered document type: Collection
+13:22:24,740 INFO  [SchemaManagerImpl] Registered document type: Collections
+13:22:24,772 INFO  [QueryMakerServiceImpl] Registering QueryMaker 'NXQL': org.nuxeo.ecm.core.storage.sql.jdbc.NXQLQueryMaker
+13:22:24,773 INFO  [SchemaManagerImpl] Registered schema: system
+13:22:24,776 INFO  [DocumentAdapterService] Registered document adapter factory: null: interface org.nuxeo.ecm.directory.localconfiguration.DirectoryConfiguration
+13:22:24,778 INFO  [DocumentAdapterService] Registered document adapter factory: null: interface org.nuxeo.ecm.core.api.facet.VersioningDocument
+13:22:24,783 INFO  [DocumentAdapterService] Registered document adapter factory: null: interface org.nuxeo.ecm.core.api.blobholder.BlobHolder
+13:22:24,784 INFO  [DocumentAdapterService] Registered document adapter factory: null: class org.nuxeo.ecm.core.api.thumbnail.ThumbnailAdapter
+13:22:25,219 INFO  [WebEngineComponent] Using web root: C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\web
+13:22:25,332 INFO  [UserService] UserService activated
+13:22:25,336 INFO  [DocumentAdapterService] Registered document adapter factory: null: interface org.nuxeo.ecm.platform.usermanager.UserAdapter
+13:22:25,363 INFO  [SchemaManagerImpl] Registered schema: documentfields
+13:22:25,363 INFO  [SchemaManagerImpl] Registered document type: FileWithDocumentFields
+13:22:25,370 INFO  [DirectoryRegistry] Registered directory: userDirectory
+13:22:25,371 INFO  [DirectoryRegistry] Registered directory: groupDirectory
+13:22:25,371 INFO  [SchemaManagerImpl] Registered schema: testCommonScalar
+13:22:25,371 INFO  [SchemaManagerImpl] Registered schema: testCommonComplex
+13:22:25,372 INFO  [SchemaManagerImpl] Registered schema: testCommonAdditionalComplex
+13:22:25,372 INFO  [SchemaManagerImpl] Registered document type: CommonDocument
+13:22:25,372 INFO  [SchemaManagerImpl] Registered facet: CommonFacet
+13:22:25,372 INFO  [SchemaManagerImpl] Registered facet: CommonAdditionalComplex
+13:22:25,374 INFO  [DataSourceComponent] Registering datasource: jdbc/nuxeojunittests
+13:22:25,469 INFO  [DataSourceComponent] Registering DataSourceLink: java:comp/env/jdbc/nxsqldirectory
+13:22:25,475 INFO  [DirectoryRegistry] Registered directory template: template-directory
+13:22:25,477 INFO  [DirectoryRegistry] Registered directory template: template-user
+13:22:25,477 INFO  [DirectoryRegistry] Registered directory template: template-group
+13:22:25,478 INFO  [DataSourceComponent] Registering DataSourceLink: java:comp/env/jdbc/repository_test
+13:22:25,486 INFO  [RepositoryManagerImpl] Registering repository: test
+13:22:25,490 INFO  [ComponentManagerImpl] Start components (isResume=false)
+13:22:25,492 INFO  [ClusterServiceImpl] Using random cluster node id: 6604897271577148017
+13:22:25,493 INFO  [DataSourceComponent] Registering datasource: jdbc/nuxeojunittests
+13:22:25,493 INFO  [DataSourceComponent] Registering DataSourceLink: java:comp/env/jdbc/repository_test
+13:22:25,494 INFO  [DataSourceComponent] Registering DataSourceLink: java:comp/env/jdbc/nxsqldirectory
+13:22:25,620 INFO  [StreamServiceImpl] Create if not exists stream: bulk/command with manager: null
+13:22:25,620 INFO  [StreamServiceImpl] Create if not exists stream: bulk/status with manager: null
+13:22:25,621 INFO  [StreamServiceImpl] Create if not exists stream: bulk/done with manager: null
+13:22:25,621 INFO  [StreamServiceImpl] Processor metrics disabled
+13:22:25,621 INFO  [StreamServiceImpl] Init Stream processor: bulkServiceProcessor
+13:22:25,657 INFO  [StreamServiceImpl] Processor streamIntrospection disabled
+13:22:25,657 INFO  [StreamServiceImpl] Init Stream processor: setProperties
+13:22:25,760 INFO  [StreamServiceImpl] Init Stream processor: setSystemProperties
+13:22:25,764 INFO  [StreamServiceImpl] Init Stream processor: removeProxy
+13:22:25,768 INFO  [StreamServiceImpl] Init Stream processor: trash
+13:22:25,771 INFO  [StreamServiceImpl] Processor idle disabled
+13:22:25,771 INFO  [StreamServiceImpl] Init Stream processor: automation
+13:22:25,775 INFO  [StreamServiceImpl] Init Stream processor: automationUi
+13:22:25,779 INFO  [StreamServiceImpl] Init Stream processor: extractBinaryFulltext
+13:22:25,782 INFO  [StreamServiceImpl] Processor fixBinaryFulltextStorage disabled
+13:22:25,782 INFO  [StreamServiceImpl] Init Stream processor: garbageCollectOrphanVersions
+13:22:25,790 INFO  [StreamServiceImpl] Init Stream processor: deletion
+13:22:25,794 INFO  [StreamServiceImpl] Init Stream processor: garbageCollectOrphanBlobs
+13:22:25,796 INFO  [StreamServiceImpl] Init Stream processor: retentionExpired
+13:22:25,799 INFO  [StreamServiceImpl] Init Stream processor: blobGC
+13:22:25,803 INFO  [StreamServiceImpl] Init Stream processor: documentGC
+13:22:25,806 INFO  [StreamServiceImpl] Init Stream processor: migration
+13:22:25,812 INFO  [WorkManagerImpl] Initializing dead letter queue to store Work in failure
+13:22:25,819 INFO  [WorkManagerImpl] Initialized work queue default, WorkQueueDescriptor(id=default categories=[] queuing=true processing=true maxThreads=4 capacity=-1)
+13:22:25,820 INFO  [WorkManagerImpl] Initialized work queue blobs, WorkQueueDescriptor(id=blobs categories=[blobListZip] queuing=true processing=true maxThreads=2 capacity=-1)
+13:22:25,820 INFO  [WorkManagerImpl] Initialized work queue updateACEStatus, WorkQueueDescriptor(id=updateACEStatus categories=[updateACEStatus] queuing=true processing=true maxThreads=1 capacity=-1)
+13:22:25,821 INFO  [WorkManagerImpl] Initialized work queue computeDigest, WorkQueueDescriptor(id=computeDigest categories=[computeDigest] queuing=true processing=true maxThreads=2 capacity=-1)
+13:22:25,822 INFO  [WorkManagerImpl] Initialized work queue transientStorageGC, WorkQueueDescriptor(id=transientStorageGC categories=[transientStorageGC] queuing=true processing=true maxThreads=1 capacity=-1)
+13:22:25,824 INFO  [MigrationServiceImpl] Not registering a migration invalidator because clustering is not enabled
+13:22:25,966 INFO  [SchemaManagerImpl] Registered schema: directory_configuration from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\directory_configuration.xsd
+13:22:25,986 INFO  [SchemaManagerImpl] Registered schema: base from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\base.xsd
+13:22:25,996 INFO  [SchemaManagerImpl] Registered schema: core-types from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\core-types.xsd
+13:22:26,007 INFO  [SchemaManagerImpl] Registered schema: user from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\user.xsd
+13:22:26,019 INFO  [SchemaManagerImpl] Registered schema: group from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\group.xsd
+13:22:26,025 INFO  [SchemaManagerImpl] Registered schema: vocabulary from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\vocabulary.xsd
+13:22:26,033 INFO  [SchemaManagerImpl] Registered schema: xvocabulary from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\xvocabulary.xsd
+13:22:26,037 INFO  [SchemaManagerImpl] Registered schema: l10nvocabulary from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\l10nvocabulary.xsd
+13:22:26,044 INFO  [SchemaManagerImpl] Registered schema: l10nxvocabulary from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\l10nxvocabulary.xsd
+13:22:26,048 INFO  [SchemaManagerImpl] Registered schema: documentsLists from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\documentsLists.xsd
+13:22:26,051 INFO  [SchemaManagerImpl] Registered schema: relation from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\relation.xsd
+13:22:26,055 INFO  [SchemaManagerImpl] Registered schema: common from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\common.xsd
+13:22:26,063 INFO  [ObjectResolverServiceImpl] Unable to configure: org.nuxeo.ecm.directory.DirectoryEntryResolver with parameters: {directory=l10nsubjects}
+13:22:26,064 INFO  [XSDLoader] type of null|null targets ObjectResolver namespace but has no matching resolver registered (please contribute to component : org.nuxeo.ecm.core.schema.ObjectResolverService)
+13:22:26,064 INFO  [ObjectResolverServiceImpl] Unable to configure: org.nuxeo.ecm.directory.DirectoryEntryResolver with parameters: {directory=l10ncoverage}
+13:22:26,064 INFO  [XSDLoader] type of coverage|null targets ObjectResolver namespace but has no matching resolver registered (please contribute to component : org.nuxeo.ecm.core.schema.ObjectResolverService)
+13:22:26,065 INFO  [ObjectResolverServiceImpl] Unable to configure: org.nuxeo.ecm.directory.DirectoryEntryResolver with parameters: {directory=nature}
+13:22:26,065 INFO  [XSDLoader] type of nature|null targets ObjectResolver namespace but has no matching resolver registered (please contribute to component : org.nuxeo.ecm.core.schema.ObjectResolverService)
+13:22:26,066 INFO  [SchemaManagerImpl] Registered schema: dublincore from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\dublincore.xsd
+13:22:26,069 INFO  [SchemaManagerImpl] Registered schema: uid from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\uid.xsd
+13:22:26,077 INFO  [SchemaManagerImpl] Registered schema: file from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\file.xsd
+13:22:26,083 INFO  [SchemaManagerImpl] Registered schema: files from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\files.xsd
+13:22:26,088 INFO  [SchemaManagerImpl] Registered schema: note from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\note.xsd
+13:22:26,094 INFO  [SchemaManagerImpl] Registered schema: domain from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\domain.xsd
+13:22:26,098 INFO  [SchemaManagerImpl] Registered schema: relatedtext from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\relatedtext.xsd
+13:22:26,103 INFO  [SchemaManagerImpl] Registered schema: publishing from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\publishing.xsd
+13:22:26,110 INFO  [SchemaManagerImpl] Registered schema: webcontainer from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\webcontainer.xsd
+13:22:26,115 INFO  [SchemaManagerImpl] Registered schema: collection from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\collection.xsd
+13:22:26,121 INFO  [SchemaManagerImpl] Registered schema: collectionMember from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\collectionMember.xsd
+13:22:26,126 INFO  [SchemaManagerImpl] Registered schema: system from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\system.xsd
+13:22:26,133 INFO  [SchemaManagerImpl] Registered schema: documentfields from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\documentfields.xsd
+13:22:26,139 INFO  [SchemaManagerImpl] Registered schema: testCommonScalar from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\testCommonScalar.xsd
+13:22:26,153 INFO  [SchemaManagerImpl] Registered schema: testCommonComplex from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\testCommonComplex.xsd
+13:22:26,163 INFO  [SchemaManagerImpl] Registered schema: testCommonAdditionalComplex from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\testCommonAdditionalComplex.xsd
+13:22:26,179 INFO  [CacheServiceImpl] Not registering a cache invalidator because clustering is not enabled
+13:22:26,332 INFO  [AbstractDirectory] Load directory: userDirectory with dataLoadingPolicy: legacy and file: users.csv
+13:22:26,401 INFO  [AbstractDirectory] Load directory: groupDirectory with dataLoadingPolicy: legacy and file: groups.csv
+13:22:26,640 INFO  [RepositoryImpl] Repository: test using lock manager: VCSLockManager(repository_test)
+13:22:26,643 INFO  [RepositoryImpl] VCS Mapper cache using: org.nuxeo.ecm.core.storage.sql.SoftRefCachingMapper
+13:22:27,046 INFO  [AutomationComponent] You can activate automation trace mode to get more information on automation executions
+13:22:27,072 INFO  [StdSchedulerFactory] Using default implementation for ThreadExecutor
+13:22:27,087 INFO  [SchedulerSignalerImpl] Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+13:22:27,087 INFO  [QuartzScheduler] Quartz Scheduler v2.5.0 created.
+13:22:27,089 INFO  [RAMJobStore] RAMJobStore initialized.
+13:22:27,090 INFO  [QuartzScheduler] Scheduler meta-data: Quartz Scheduler (v2.5.0) 'Quartz' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 1 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+13:22:27,090 INFO  [StdSchedulerFactory] Quartz scheduler 'Quartz' initialized from an externally provided properties instance.
+13:22:27,090 INFO  [StdSchedulerFactory] Quartz scheduler version: 2.5.0
+13:22:27,091 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED started.
+13:22:27,095 INFO  [SchedulerServiceImpl] Registering: Schedule blobManagerDeleteMarkedBlobsSchedule (cron=0 0/15 * * * ?)
+13:22:27,110 INFO  [SchedulerServiceImpl] Registering: Schedule softDeleteCleanup (cron=0 0/15 * * * ?)
+13:22:27,113 INFO  [SchedulerServiceImpl] Registering: Schedule aceScheduler (cron=0 0/5 * * * ?)
+13:22:27,114 INFO  [SchedulerServiceImpl] Registering: Schedule transientStoreGC (cron=0 0/15 * * * ?)
+13:22:27,115 INFO  [SchedulerServiceImpl] scheduler started
+13:22:27,175 WARN  [CommandLineExecutorComponent] Shell command: gswin64c is not available, the following Nuxeo commands won't be available: [ps2pdf], (command gswin64c not found in system path - You need to install GhostScript.)
+13:22:27,175 WARN  [CommandLineExecutorComponent] Shell command: pdftotext is not available, the following Nuxeo commands won't be available: [pdftotext], (command pdftotext not found in system path - You need to install pdftotext.)
+13:22:27,175 WARN  [CommandLineExecutorComponent] There is no timeout command available, command executions won't be time-boxed.
+13:22:27,188 ERROR [AbstractRuntimeService$1] NUXEO INSTANCE REGISTRATION FILE IS MISSING
+
+***** This Nuxeo instance is not registered *****
+This Nuxeo instance can only be used for development and will be stopped if used in production
+
+13:22:27,217 INFO  [ComputationPool] bulk/scroller: Starting pool
+13:22:27,229 INFO  [ComputationPool] bulk/status: Starting pool
+13:22:27,233 INFO  [ComputationPool] bulk/setProperties: Starting pool
+13:22:27,236 INFO  [ComputationPool] bulk/setSystemProperties: Starting pool
+13:22:27,237 INFO  [ComputationPool] bulk/removeProxy: Starting pool
+13:22:27,239 INFO  [ComputationPool] bulk/trash: Starting pool
+13:22:27,239 INFO  [ComputationPool] bulk/automation: Starting pool
+13:22:27,242 INFO  [ComputationPool] bulk/automationUi: Starting pool
+13:22:27,243 INFO  [ComputationPool] bulk/extractBinaryFulltext: Starting pool
+13:22:27,244 INFO  [ComputationPool] bulk/garbageCollectOrphanVersions: Starting pool
+13:22:27,246 INFO  [ComputationPool] bulk/deletion: Starting pool
+13:22:27,247 INFO  [ComputationPool] bulk/garbageCollectOrphanBlobs: Starting pool
+13:22:27,249 INFO  [ComputationPool] retention/retentionExpired: Starting pool
+13:22:27,250 INFO  [ComputationPool] blob/gc: Starting pool
+13:22:27,251 INFO  [ComputationPool] document/gc: Starting pool
+13:22:27,253 INFO  [WorkManagerImpl] Activated work queue default, WorkQueueDescriptor(id=default categories=[] queuing=true processing=true maxThreads=4 capacity=-1)
+13:22:27,255 INFO  [WorkManagerImpl] Activated work queue blobs, WorkQueueDescriptor(id=blobs categories=[blobListZip] queuing=true processing=true maxThreads=2 capacity=-1)
+13:22:27,255 INFO  [WorkManagerImpl] Activated work queue updateACEStatus, WorkQueueDescriptor(id=updateACEStatus categories=[updateACEStatus] queuing=true processing=true maxThreads=1 capacity=-1)
+13:22:27,256 INFO  [WorkManagerImpl] Activated work queue computeDigest, WorkQueueDescriptor(id=computeDigest categories=[computeDigest] queuing=true processing=true maxThreads=2 capacity=-1)
+13:22:27,256 INFO  [WorkManagerImpl] Activated work queue transientStorageGC, WorkQueueDescriptor(id=transientStorageGC categories=[transientStorageGC] queuing=true processing=true maxThreads=1 capacity=-1)
+13:22:27,458 INFO  [OSGiRuntimeService] Nuxeo Platform Started
+======================================================================
+= Component Loading Status: Pending: 0 / Missing: 0 / Unstarted: 0 / Total: 194
+======================================================================
+13:22:27,746 INFO  [LocalBlobProvider] Registering blob provider 'test' using directory: C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\data\binaries
+13:22:28,243 WARN  [TracerFactory] 
+
+****** chain ******
+Name: Document.CallChatbot
+Exception: OperationException
+Caught error: Le document n'a pas de blob à file:content
+Caused by: org.nuxeo.ecm.automation.OperationException: Le document n'a pas de blob à file:content
+****** Hierarchy calls ******
+	org.qualitified.addons.CallChatbot
+
+13:22:28,258 INFO  [DomainEventProducerListener] Skip domain events transaction status is not committed: 4
+13:22:28,419 INFO  [ComputationPool] bulk/deletion: Stopping
+13:22:28,419 INFO  [ComputationPool] bulk/removeProxy: Stopping
+13:22:28,420 INFO  [ComputationPool] bulk/setProperties: Stopping
+13:22:28,420 INFO  [ComputationPool] bulk/garbageCollectOrphanVersions: Stopping
+13:22:28,420 INFO  [ComputationPool] retention/retentionExpired: Stopping
+13:22:28,420 INFO  [ComputationPool] bulk/garbageCollectOrphanBlobs: Stopping
+13:22:28,420 INFO  [ComputationPool] bulk/extractBinaryFulltext: Stopping
+13:22:28,421 INFO  [ComputationPool] bulk/trash: Stopping
+13:22:28,421 INFO  [ComputationPool] bulk/automation: Stopping
+13:22:28,421 INFO  [ComputationPool] blob/gc: Stopping
+13:22:28,421 INFO  [ComputationPool] bulk/status: Stopping
+13:22:28,421 INFO  [ComputationPool] bulk/automationUi: Stopping
+13:22:28,421 INFO  [ComputationPool] document/gc: Stopping
+13:22:28,421 INFO  [ComputationPool] bulk/setSystemProperties: Stopping
+13:22:28,421 INFO  [ComputationPool] bulk/scroller: Stopping
+13:22:28,465 INFO  [AbstractRuntimeService] Stopping Nuxeo Runtime service: OSGi NXRuntime; version: 1.4.0
+13:22:28,465 INFO  [ComponentManagerImpl] Stopping Nuxeo Components
+13:22:28,466 INFO  [ComponentManagerImpl] Stop components (isStandby=false)
+13:22:28,469 INFO  [WorkManagerImpl] Deactivated work queue default
+13:22:28,469 INFO  [WorkManagerImpl] Deactivated work queue blobs
+13:22:28,469 INFO  [WorkManagerImpl] Deactivated work queue updateACEStatus
+13:22:28,469 INFO  [WorkManagerImpl] Deactivated work queue computeDigest
+13:22:28,469 INFO  [WorkManagerImpl] Deactivated work queue transientStorageGC
+13:22:28,472 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED paused.
+13:22:28,474 INFO  [RepositoryService] Shutting down repository manager
+13:22:28,477 INFO  [DataSourceComponent] Unregistering DataSourceLink: java:comp/env/jdbc/repository_test
+13:22:28,477 INFO  [DataSourceComponent] Unregistering DataSourceLink: java:comp/env/jdbc/nxsqldirectory
+13:22:28,478 INFO  [DataSourceComponent] Unregistering datasource: jdbc/nuxeojunittests
+13:22:28,479 INFO  [ComponentManagerImpl] Deactivate components
+13:22:28,481 INFO  [UserService] UserService deactivated
+13:22:28,481 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED shutting down.
+13:22:28,481 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED paused.
+13:22:28,481 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED shutdown complete.
+13:22:29,208 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.osgi.app
+13:22:29,224 INFO  [OSGIRuntimeTestActivator] Starting Runtime Activator
+13:22:29,228 INFO  [JavaUtilLoggingHelper] Redirecting java.util.logging to Apache Log4j, threshold is INFO
+13:22:29,229 INFO  [AbstractRuntimeService] Starting Nuxeo Runtime service: OSGi NXRuntime; version: 1.4.0
+13:22:29,242 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory
+13:22:29,245 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.directory.DirectoryServiceImpl. Waiting for: [service:org.nuxeo.runtime.cluster.ClusterService, service:org.nuxeo.ecm.core.cache.CacheService]
+13:22:29,247 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.directory.GenericDirectory. Waiting for: [service:org.nuxeo.ecm.directory.DirectoryServiceImpl]
+13:22:29,249 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.directory.core.CoreDirectoryFactory. Waiting for: [service:org.nuxeo.ecm.directory.DirectoryServiceImpl]
+13:22:29,253 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.stream
+13:22:29,262 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.actions
+13:22:29,267 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.bulk.test
+13:22:29,268 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.event
+13:22:29,273 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.scheduler.SchedulerService. Waiting for: [service:org.nuxeo.runtime.cluster.ClusterService]
+13:22:29,274 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.features
+13:22:29,276 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.automation.features.operations. Waiting for: [service:org.nuxeo.ecm.core.automation.coreContrib]
+13:22:29,280 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.automation.features.bulk. Waiting for: [service:org.nuxeo.ecm.core.bulk.config]
+13:22:29,280 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.bulk
+13:22:29,286 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.metrics
+13:22:29,287 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.schema
+13:22:29,293 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.scripting
+13:22:29,295 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.automation.scripting.internals.AutomationScriptingComponent. Waiting for: [service:org.nuxeo.ecm.core.operation.OperationServiceComponent]
+13:22:29,297 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.jtajca
+13:22:29,298 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.pubsub
+13:22:29,301 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.runtime.pubsub.ClusterActionService. Waiting for: [service:org.nuxeo.runtime.cluster.ClusterService]
+13:22:29,301 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.mimetype
+13:22:29,304 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.test
+13:22:29,307 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory.types.contrib
+13:22:29,310 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory.sql
+13:22:29,312 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.directory.sql.SQLDirectoryFactory. Waiting for: [service:org.nuxeo.ecm.directory.DirectoryServiceImpl]
+13:22:29,313 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.storage
+13:22:29,315 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.core
+13:22:29,317 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.operation.OperationServiceComponent. Waiting for: [service:org.nuxeo.runtime.management.ServerLocator]
+13:22:29,324 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.commandline.executor
+13:22:29,329 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.webengine.core
+13:22:29,331 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.webengine.WebEngineComponent. Waiting for: [service:org.nuxeo.ecm.platform.ui.web.auth.service.PluggableAuthenticationService]
+13:22:29,332 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.platform.ui.web.auth.WebEngineConfig. Waiting for: [service:org.nuxeo.ecm.platform.ui.web.auth.defaultConfig, service:org.nuxeo.ecm.platform.ui.web.auth.service.PluggableAuthenticationService]
+13:22:29,333 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core
+13:22:29,336 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.repository.RepositoryServiceComponent. Waiting for: [service:org.nuxeo.runtime.cluster.ClusterService, service:org.nuxeo.ecm.core.api.repository.RepositoryManager]
+13:22:29,370 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.versioning.default-policies. Waiting for: [service:org.nuxeo.ecm.platform.el.service]
+13:22:29,388 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.storage.sql
+13:22:29,393 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.repository.RepositoryService. Waiting for: [service:org.nuxeo.ecm.core.storage.sql.RepositoryService]
+13:22:29,394 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.storage.sql.RepositoryService. Waiting for: [service:org.nuxeo.ecm.core.repository.RepositoryServiceComponent, service:org.nuxeo.ecm.core.api.repository.RepositoryManager]
+13:22:29,394 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.query
+13:22:29,396 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.convert.api
+13:22:29,396 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.directory.test
+13:22:29,396 INFO  [BundleRegistry] Registering resolved bundle: org.qualitified.addons.javaaddon-core
+13:22:29,399 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory.api
+13:22:29,403 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.cluster
+13:22:29,404 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.runtime.cluster.ClusterService. Waiting for: [service:org.nuxeo.runtime.kv.KeyValueService]
+13:22:29,404 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.api
+13:22:29,416 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.datasource
+13:22:29,419 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.convert
+13:22:29,423 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.el
+13:22:29,425 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.directory.sql.tests
+13:22:29,426 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.directory.test.sql. Waiting for: [service:org.nuxeo.runtime.datasource.test]
+13:22:29,427 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.query.api
+13:22:29,428 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.migration
+13:22:29,430 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.runtime.migration.MigrationService. Waiting for: [service:org.nuxeo.runtime.kv.KeyValueService]
+13:22:29,430 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.reload
+13:22:29,431 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.management
+13:22:29,433 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.runtime.management.ResourcePublisher. Waiting for: [service:org.nuxeo.runtime.management.ServerLocator]
+13:22:29,435 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.stream.test
+13:22:29,436 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.api
+13:22:29,436 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.dublincore
+13:22:29,438 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.server
+13:22:29,439 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.automation.server.AutomationServer. Waiting for: [service:org.nuxeo.ecm.automation.io.services.IOComponent]
+13:22:29,441 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.automation.server.auth.config. Waiting for: [service:org.nuxeo.ecm.platform.ui.web.auth.defaultConfig]
+13:22:29,444 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.io
+13:22:29,449 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.io.download.DownloadService. Waiting for: [service:org.nuxeo.ecm.core.transientstore.TransientStorageComponent]
+13:22:29,451 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.web.common
+13:22:29,465 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.runtime.kv
+13:22:29,469 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.core.convert.plugins
+13:22:29,471 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.content.template
+13:22:29,477 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.automation.io
+13:22:29,482 INFO  [BundleRegistry] Registering resolved bundle: org.nuxeo.ecm.platform.usermanager
+13:22:29,486 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.platform.usermanager.UserManagerImpl. Waiting for: [service:org.nuxeo.ecm.core.cache.CacheService]
+13:22:29,628 INFO  [ComponentManagerImpl] Registration delayed for component: service:org.nuxeo.ecm.core.test.repository. Waiting for: [service:org.nuxeo.runtime.datasource.test]
+13:22:29,656 INFO  [RuntimeStreamFeature] Deploying Nuxeo Stream using Mem
+13:22:29,659 INFO  [WorkManagerFeature] Deploying WorkManager using default implementation
+13:22:29,667 INFO  [VCSRepositoryFeature] Deploying a VCS repository using H2
+13:22:29,667 INFO  [DirectoryFeature] Deploying Directory using Sql
+13:22:29,669 INFO  [ComponentManagerImpl] Starting Nuxeo Components
+13:22:29,669 INFO  [ComponentManagerImpl] Instantiate components
+13:22:29,672 INFO  [ComponentManagerImpl] Activate components
+13:22:29,677 INFO  [SchemaManagerImpl] Registered schema: directory_configuration
+13:22:29,678 INFO  [SchemaManagerImpl] Registered facet: DirectoryLocalConfiguration
+13:22:29,678 INFO  [SchemaManagerImpl] Registered schema: base
+13:22:29,678 INFO  [SchemaManagerImpl] Registered schema: core-types
+13:22:29,686 INFO  [SchemaManagerImpl] Registered schema: user
+13:22:29,686 INFO  [SchemaManagerImpl] Registered schema: group
+13:22:29,686 INFO  [SchemaManagerImpl] Registered schema: vocabulary
+13:22:29,686 INFO  [SchemaManagerImpl] Registered schema: xvocabulary
+13:22:29,686 INFO  [SchemaManagerImpl] Registered schema: l10nvocabulary
+13:22:29,686 INFO  [SchemaManagerImpl] Registered schema: l10nxvocabulary
+13:22:29,686 INFO  [SchemaManagerImpl] Registered schema: documentsLists
+13:22:29,686 INFO  [SchemaManagerImpl] Registered schema: relation
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: common
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: dublincore
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: uid
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: file
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: files
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: note
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: domain
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: relatedtext
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: publishing
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: webcontainer
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: collection
+13:22:29,687 INFO  [SchemaManagerImpl] Registered schema: collectionMember
+13:22:29,687 INFO  [SchemaManagerImpl] Registered global prefetch: common, dublincore
+13:22:29,687 INFO  [SchemaManagerImpl] Registered clearComplexPropertyBeforeSet: true
+13:22:29,687 INFO  [SchemaManagerImpl] Registered allowVersionWriteForDublinCore: false
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: Folderish
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: Orderable
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: Versionable
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: Downloadable
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: Publishable
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: PublishSpace
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: MasterPublishSpace
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: Commentable
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: WebView
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: SuperSpace
+13:22:29,688 INFO  [SchemaManagerImpl] Registered facet: HiddenInNavigation
+13:22:29,689 INFO  [SchemaManagerImpl] Registered facet: SystemDocument
+13:22:29,689 INFO  [SchemaManagerImpl] Registered facet: NotFulltextIndexable
+13:22:29,689 INFO  [SchemaManagerImpl] Registered facet: BigFolder
+13:22:29,689 INFO  [SchemaManagerImpl] Registered facet: HiddenInCreation
+13:22:29,689 INFO  [SchemaManagerImpl] Registered facet: HasRelatedText
+13:22:29,689 INFO  [SchemaManagerImpl] Registered facet: Collection
+13:22:29,690 INFO  [SchemaManagerImpl] Registered facet: NotCollectionMember
+13:22:29,690 INFO  [SchemaManagerImpl] Registered facet: CollectionMember
+13:22:29,690 INFO  [SchemaManagerImpl] Registered proxies descriptor for schemas: [collectionMember]
+13:22:29,691 INFO  [SchemaManagerImpl] Registered document type: Folder
+13:22:29,691 INFO  [SchemaManagerImpl] Registered document type: OrderedFolder
+13:22:29,691 INFO  [SchemaManagerImpl] Registered document type: HiddenFolder
+13:22:29,691 INFO  [SchemaManagerImpl] Registered document type: Root
+13:22:29,691 INFO  [SchemaManagerImpl] Registered document type: Relation
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: Domain
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: WorkspaceRoot
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: Workspace
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: TemplateRoot
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: SectionRoot
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: Section
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: File
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: Note
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: Collection
+13:22:29,692 INFO  [SchemaManagerImpl] Registered document type: Collections
+13:22:29,696 INFO  [QueryMakerServiceImpl] Registering QueryMaker 'NXQL': org.nuxeo.ecm.core.storage.sql.jdbc.NXQLQueryMaker
+13:22:29,696 INFO  [SchemaManagerImpl] Registered schema: system
+13:22:29,697 INFO  [DocumentAdapterService] Registered document adapter factory: null: interface org.nuxeo.ecm.directory.localconfiguration.DirectoryConfiguration
+13:22:29,697 INFO  [DocumentAdapterService] Registered document adapter factory: null: interface org.nuxeo.ecm.core.api.facet.VersioningDocument
+13:22:29,697 INFO  [DocumentAdapterService] Registered document adapter factory: null: interface org.nuxeo.ecm.core.api.blobholder.BlobHolder
+13:22:29,698 INFO  [DocumentAdapterService] Registered document adapter factory: null: class org.nuxeo.ecm.core.api.thumbnail.ThumbnailAdapter
+13:22:29,710 INFO  [WebEngineComponent] Using web root: C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-3089641114799252227.tmp\web
+13:22:29,715 INFO  [UserService] UserService activated
+13:22:29,715 INFO  [DocumentAdapterService] Registered document adapter factory: null: interface org.nuxeo.ecm.platform.usermanager.UserAdapter
+13:22:29,718 INFO  [SchemaManagerImpl] Registered schema: documentfields
+13:22:29,720 INFO  [SchemaManagerImpl] Registered document type: FileWithDocumentFields
+13:22:29,720 INFO  [DirectoryRegistry] Registered directory: userDirectory
+13:22:29,720 INFO  [DirectoryRegistry] Registered directory: groupDirectory
+13:22:29,720 INFO  [SchemaManagerImpl] Registered schema: testCommonScalar
+13:22:29,720 INFO  [SchemaManagerImpl] Registered schema: testCommonComplex
+13:22:29,721 INFO  [SchemaManagerImpl] Registered schema: testCommonAdditionalComplex
+13:22:29,721 INFO  [SchemaManagerImpl] Registered document type: CommonDocument
+13:22:29,721 INFO  [SchemaManagerImpl] Registered facet: CommonFacet
+13:22:29,721 INFO  [SchemaManagerImpl] Registered facet: CommonAdditionalComplex
+13:22:29,721 INFO  [DataSourceComponent] Registering datasource: jdbc/nuxeojunittests
+13:22:29,729 INFO  [DataSourceComponent] Registering DataSourceLink: java:comp/env/jdbc/nxsqldirectory
+13:22:29,730 INFO  [DirectoryRegistry] Registered directory template: template-directory
+13:22:29,730 INFO  [DirectoryRegistry] Registered directory template: template-user
+13:22:29,730 INFO  [DirectoryRegistry] Registered directory template: template-group
+13:22:29,730 INFO  [DataSourceComponent] Registering DataSourceLink: java:comp/env/jdbc/repository_test
+13:22:29,730 INFO  [RepositoryManagerImpl] Registering repository: test
+13:22:29,731 INFO  [ComponentManagerImpl] Start components (isResume=false)
+13:22:29,731 INFO  [ClusterServiceImpl] Using random cluster node id: 3949558807760127463
+13:22:29,731 INFO  [DataSourceComponent] Registering datasource: jdbc/nuxeojunittests
+13:22:29,731 INFO  [DataSourceComponent] Registering DataSourceLink: java:comp/env/jdbc/repository_test
+13:22:29,731 INFO  [DataSourceComponent] Registering DataSourceLink: java:comp/env/jdbc/nxsqldirectory
+13:22:29,781 INFO  [StreamServiceImpl] Create if not exists stream: bulk/command with manager: null
+13:22:29,781 INFO  [StreamServiceImpl] Create if not exists stream: bulk/status with manager: null
+13:22:29,781 INFO  [StreamServiceImpl] Create if not exists stream: bulk/done with manager: null
+13:22:29,781 INFO  [StreamServiceImpl] Processor metrics disabled
+13:22:29,781 INFO  [StreamServiceImpl] Init Stream processor: bulkServiceProcessor
+13:22:29,782 INFO  [StreamServiceImpl] Processor streamIntrospection disabled
+13:22:29,782 INFO  [StreamServiceImpl] Init Stream processor: setProperties
+13:22:29,783 INFO  [StreamServiceImpl] Init Stream processor: setSystemProperties
+13:22:29,785 INFO  [StreamServiceImpl] Init Stream processor: removeProxy
+13:22:29,785 INFO  [StreamServiceImpl] Init Stream processor: trash
+13:22:29,786 INFO  [StreamServiceImpl] Processor idle disabled
+13:22:29,786 INFO  [StreamServiceImpl] Init Stream processor: automation
+13:22:29,787 INFO  [StreamServiceImpl] Init Stream processor: automationUi
+13:22:29,787 INFO  [StreamServiceImpl] Init Stream processor: extractBinaryFulltext
+13:22:29,789 INFO  [StreamServiceImpl] Processor fixBinaryFulltextStorage disabled
+13:22:29,790 INFO  [StreamServiceImpl] Init Stream processor: garbageCollectOrphanVersions
+13:22:29,791 INFO  [StreamServiceImpl] Init Stream processor: deletion
+13:22:29,792 INFO  [StreamServiceImpl] Init Stream processor: garbageCollectOrphanBlobs
+13:22:29,792 INFO  [StreamServiceImpl] Init Stream processor: retentionExpired
+13:22:29,793 INFO  [StreamServiceImpl] Init Stream processor: blobGC
+13:22:29,794 INFO  [StreamServiceImpl] Init Stream processor: documentGC
+13:22:29,794 INFO  [StreamServiceImpl] Init Stream processor: migration
+13:22:29,795 INFO  [WorkManagerImpl] Initializing dead letter queue to store Work in failure
+13:22:29,796 INFO  [WorkManagerImpl] Initialized work queue default, WorkQueueDescriptor(id=default categories=[] queuing=true processing=true maxThreads=4 capacity=-1)
+13:22:29,797 INFO  [WorkManagerImpl] Initialized work queue blobs, WorkQueueDescriptor(id=blobs categories=[blobListZip] queuing=true processing=true maxThreads=2 capacity=-1)
+13:22:29,798 INFO  [WorkManagerImpl] Initialized work queue updateACEStatus, WorkQueueDescriptor(id=updateACEStatus categories=[updateACEStatus] queuing=true processing=true maxThreads=1 capacity=-1)
+13:22:29,798 INFO  [WorkManagerImpl] Initialized work queue computeDigest, WorkQueueDescriptor(id=computeDigest categories=[computeDigest] queuing=true processing=true maxThreads=2 capacity=-1)
+13:22:29,799 INFO  [WorkManagerImpl] Initialized work queue transientStorageGC, WorkQueueDescriptor(id=transientStorageGC categories=[transientStorageGC] queuing=true processing=true maxThreads=1 capacity=-1)
+13:22:29,799 INFO  [MigrationServiceImpl] Not registering a migration invalidator because clustering is not enabled
+13:22:29,835 INFO  [SchemaManagerImpl] Registered schema: directory_configuration from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\directory_configuration.xsd
+13:22:29,840 INFO  [SchemaManagerImpl] Registered schema: base from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\base.xsd
+13:22:29,844 INFO  [SchemaManagerImpl] Registered schema: core-types from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\core-types.xsd
+13:22:29,850 INFO  [SchemaManagerImpl] Registered schema: user from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\user.xsd
+13:22:29,857 INFO  [SchemaManagerImpl] Registered schema: group from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\group.xsd
+13:22:29,864 INFO  [SchemaManagerImpl] Registered schema: vocabulary from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\vocabulary.xsd
+13:22:29,870 INFO  [SchemaManagerImpl] Registered schema: xvocabulary from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\xvocabulary.xsd
+13:22:29,877 INFO  [SchemaManagerImpl] Registered schema: l10nvocabulary from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\l10nvocabulary.xsd
+13:22:29,881 INFO  [SchemaManagerImpl] Registered schema: l10nxvocabulary from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\l10nxvocabulary.xsd
+13:22:29,886 INFO  [SchemaManagerImpl] Registered schema: documentsLists from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\documentsLists.xsd
+13:22:29,892 INFO  [SchemaManagerImpl] Registered schema: relation from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\relation.xsd
+13:22:29,896 INFO  [SchemaManagerImpl] Registered schema: common from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\common.xsd
+13:22:29,903 INFO  [ObjectResolverServiceImpl] Unable to configure: org.nuxeo.ecm.directory.DirectoryEntryResolver with parameters: {directory=l10nsubjects}
+13:22:29,903 INFO  [XSDLoader] type of null|null targets ObjectResolver namespace but has no matching resolver registered (please contribute to component : org.nuxeo.ecm.core.schema.ObjectResolverService)
+13:22:29,903 INFO  [ObjectResolverServiceImpl] Unable to configure: org.nuxeo.ecm.directory.DirectoryEntryResolver with parameters: {directory=l10ncoverage}
+13:22:29,904 INFO  [XSDLoader] type of coverage|null targets ObjectResolver namespace but has no matching resolver registered (please contribute to component : org.nuxeo.ecm.core.schema.ObjectResolverService)
+13:22:29,904 INFO  [ObjectResolverServiceImpl] Unable to configure: org.nuxeo.ecm.directory.DirectoryEntryResolver with parameters: {directory=nature}
+13:22:29,904 INFO  [XSDLoader] type of nature|null targets ObjectResolver namespace but has no matching resolver registered (please contribute to component : org.nuxeo.ecm.core.schema.ObjectResolverService)
+13:22:29,904 INFO  [SchemaManagerImpl] Registered schema: dublincore from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\dublincore.xsd
+13:22:29,911 INFO  [SchemaManagerImpl] Registered schema: uid from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\uid.xsd
+13:22:29,919 INFO  [SchemaManagerImpl] Registered schema: file from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\file.xsd
+13:22:29,926 INFO  [SchemaManagerImpl] Registered schema: files from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\files.xsd
+13:22:29,932 INFO  [SchemaManagerImpl] Registered schema: note from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\note.xsd
+13:22:29,937 INFO  [SchemaManagerImpl] Registered schema: domain from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\domain.xsd
+13:22:29,943 INFO  [SchemaManagerImpl] Registered schema: relatedtext from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\relatedtext.xsd
+13:22:29,947 INFO  [SchemaManagerImpl] Registered schema: publishing from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\publishing.xsd
+13:22:29,954 INFO  [SchemaManagerImpl] Registered schema: webcontainer from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\webcontainer.xsd
+13:22:29,957 INFO  [SchemaManagerImpl] Registered schema: collection from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\collection.xsd
+13:22:29,961 INFO  [SchemaManagerImpl] Registered schema: collectionMember from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\collectionMember.xsd
+13:22:29,966 INFO  [SchemaManagerImpl] Registered schema: system from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\system.xsd
+13:22:29,969 INFO  [SchemaManagerImpl] Registered schema: documentfields from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\documentfields.xsd
+13:22:29,974 INFO  [SchemaManagerImpl] Registered schema: testCommonScalar from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\testCommonScalar.xsd
+13:22:29,983 INFO  [SchemaManagerImpl] Registered schema: testCommonComplex from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\testCommonComplex.xsd
+13:22:29,988 INFO  [SchemaManagerImpl] Registered schema: testCommonAdditionalComplex from C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-5999593181721043619.tmp\tmp\schemas\testCommonAdditionalComplex.xsd
+13:22:29,989 INFO  [CacheServiceImpl] Not registering a cache invalidator because clustering is not enabled
+13:22:29,999 INFO  [AbstractDirectory] Load directory: userDirectory with dataLoadingPolicy: legacy and file: users.csv
+13:22:30,005 INFO  [AbstractDirectory] Load directory: groupDirectory with dataLoadingPolicy: legacy and file: groups.csv
+13:22:30,079 INFO  [RepositoryImpl] Repository: test using lock manager: VCSLockManager(repository_test)
+13:22:30,081 INFO  [RepositoryImpl] VCS Mapper cache using: org.nuxeo.ecm.core.storage.sql.SoftRefCachingMapper
+13:22:30,108 INFO  [AutomationComponent] You can activate automation trace mode to get more information on automation executions
+13:22:30,109 INFO  [StdSchedulerFactory] Using default implementation for ThreadExecutor
+13:22:30,111 INFO  [SchedulerSignalerImpl] Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+13:22:30,111 INFO  [QuartzScheduler] Quartz Scheduler v2.5.0 created.
+13:22:30,111 INFO  [RAMJobStore] RAMJobStore initialized.
+13:22:30,111 INFO  [QuartzScheduler] Scheduler meta-data: Quartz Scheduler (v2.5.0) 'Quartz' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 1 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+13:22:30,111 INFO  [StdSchedulerFactory] Quartz scheduler 'Quartz' initialized from an externally provided properties instance.
+13:22:30,111 INFO  [StdSchedulerFactory] Quartz scheduler version: 2.5.0
+13:22:30,112 INFO  [SchedulerServiceImpl] Registering: Schedule blobManagerDeleteMarkedBlobsSchedule (cron=0 0/15 * * * ?)
+13:22:30,112 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED started.
+13:22:30,113 INFO  [SchedulerServiceImpl] Registering: Schedule softDeleteCleanup (cron=0 0/15 * * * ?)
+13:22:30,113 INFO  [SchedulerServiceImpl] Registering: Schedule aceScheduler (cron=0 0/5 * * * ?)
+13:22:30,114 INFO  [SchedulerServiceImpl] Registering: Schedule transientStoreGC (cron=0 0/15 * * * ?)
+13:22:30,114 INFO  [SchedulerServiceImpl] scheduler started
+13:22:30,161 WARN  [CommandLineExecutorComponent] Shell command: gswin64c is not available, the following Nuxeo commands won't be available: [ps2pdf], (command gswin64c not found in system path - You need to install GhostScript.)
+13:22:30,161 WARN  [CommandLineExecutorComponent] Shell command: pdftotext is not available, the following Nuxeo commands won't be available: [pdftotext], (command pdftotext not found in system path - You need to install pdftotext.)
+13:22:30,161 WARN  [CommandLineExecutorComponent] There is no timeout command available, command executions won't be time-boxed.
+13:22:30,162 ERROR [AbstractRuntimeService$1] NUXEO INSTANCE REGISTRATION FILE IS MISSING
+
+***** This Nuxeo instance is not registered *****
+This Nuxeo instance can only be used for development and will be stopped if used in production
+
+13:22:30,166 INFO  [ComputationPool] bulk/scroller: Starting pool
+13:22:30,168 INFO  [ComputationPool] bulk/status: Starting pool
+13:22:30,169 INFO  [ComputationPool] bulk/setProperties: Starting pool
+13:22:30,171 INFO  [ComputationPool] bulk/setSystemProperties: Starting pool
+13:22:30,172 INFO  [ComputationPool] bulk/removeProxy: Starting pool
+13:22:30,174 INFO  [ComputationPool] bulk/trash: Starting pool
+13:22:30,175 INFO  [ComputationPool] bulk/automation: Starting pool
+13:22:30,177 INFO  [ComputationPool] bulk/automationUi: Starting pool
+13:22:30,180 INFO  [ComputationPool] bulk/extractBinaryFulltext: Starting pool
+13:22:30,182 INFO  [ComputationPool] bulk/garbageCollectOrphanVersions: Starting pool
+13:22:30,183 INFO  [ComputationPool] bulk/deletion: Starting pool
+13:22:30,185 INFO  [ComputationPool] bulk/garbageCollectOrphanBlobs: Starting pool
+13:22:30,186 INFO  [ComputationPool] retention/retentionExpired: Starting pool
+13:22:30,188 INFO  [ComputationPool] blob/gc: Starting pool
+13:22:30,189 INFO  [ComputationPool] document/gc: Starting pool
+13:22:30,189 INFO  [WorkManagerImpl] Activated work queue default, WorkQueueDescriptor(id=default categories=[] queuing=true processing=true maxThreads=4 capacity=-1)
+13:22:30,189 INFO  [WorkManagerImpl] Activated work queue blobs, WorkQueueDescriptor(id=blobs categories=[blobListZip] queuing=true processing=true maxThreads=2 capacity=-1)
+13:22:30,190 INFO  [WorkManagerImpl] Activated work queue updateACEStatus, WorkQueueDescriptor(id=updateACEStatus categories=[updateACEStatus] queuing=true processing=true maxThreads=1 capacity=-1)
+13:22:30,190 INFO  [WorkManagerImpl] Activated work queue computeDigest, WorkQueueDescriptor(id=computeDigest categories=[computeDigest] queuing=true processing=true maxThreads=2 capacity=-1)
+13:22:30,190 INFO  [WorkManagerImpl] Activated work queue transientStorageGC, WorkQueueDescriptor(id=transientStorageGC categories=[transientStorageGC] queuing=true processing=true maxThreads=1 capacity=-1)
+13:22:30,217 INFO  [OSGiRuntimeService] Nuxeo Platform Started
+======================================================================
+= Component Loading Status: Pending: 0 / Missing: 0 / Unstarted: 0 / Total: 194
+======================================================================
+13:22:30,329 INFO  [LocalBlobProvider] Registering blob provider 'test' using directory: C:\nuxeo\nuxeo-server-tomcat-2025.0\javaaddon\javaaddon-core\target\nxruntime-main-3089641114799252227.tmp\data\binaries
+13:22:30,496 WARN  [TracerFactory] 
+
+****** chain ******
+Name: Document.SendFileToChatbot
+Exception: OperationException
+Caught error: Le document n'a pas de blob à file:content
+Caused by: org.nuxeo.ecm.automation.OperationException: Le document n'a pas de blob à file:content
+****** Hierarchy calls ******
+	org.qualitified.addons.SendFileToChatbot
+
+13:22:30,504 INFO  [DomainEventProducerListener] Skip domain events transaction status is not committed: 4
+13:22:30,704 INFO  [ComputationPool] bulk/garbageCollectOrphanVersions: Stopping
+13:22:30,704 INFO  [ComputationPool] retention/retentionExpired: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/deletion: Stopping
+13:22:30,704 INFO  [ComputationPool] document/gc: Stopping
+13:22:30,704 INFO  [ComputationPool] blob/gc: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/extractBinaryFulltext: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/garbageCollectOrphanBlobs: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/removeProxy: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/automation: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/status: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/setProperties: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/automationUi: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/setSystemProperties: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/trash: Stopping
+13:22:30,704 INFO  [ComputationPool] bulk/scroller: Stopping
+13:22:30,793 INFO  [AbstractRuntimeService] Stopping Nuxeo Runtime service: OSGi NXRuntime; version: 1.4.0
+13:22:30,793 INFO  [ComponentManagerImpl] Stopping Nuxeo Components
+13:22:30,793 INFO  [ComponentManagerImpl] Stop components (isStandby=false)
+13:22:30,793 INFO  [WorkManagerImpl] Deactivated work queue default
+13:22:30,793 INFO  [WorkManagerImpl] Deactivated work queue blobs
+13:22:30,793 INFO  [WorkManagerImpl] Deactivated work queue updateACEStatus
+13:22:30,794 INFO  [WorkManagerImpl] Deactivated work queue computeDigest
+13:22:30,794 INFO  [WorkManagerImpl] Deactivated work queue transientStorageGC
+13:22:30,795 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED paused.
+13:22:30,797 INFO  [RepositoryService] Shutting down repository manager
+13:22:30,797 INFO  [DataSourceComponent] Unregistering DataSourceLink: java:comp/env/jdbc/repository_test
+13:22:30,797 INFO  [DataSourceComponent] Unregistering DataSourceLink: java:comp/env/jdbc/nxsqldirectory
+13:22:30,797 INFO  [DataSourceComponent] Unregistering datasource: jdbc/nuxeojunittests
+13:22:30,798 INFO  [ComponentManagerImpl] Deactivate components
+13:22:30,798 INFO  [UserService] UserService deactivated
+13:22:30,798 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED shutting down.
+13:22:30,798 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED paused.
+13:22:30,798 INFO  [QuartzScheduler] Scheduler Quartz_$_NON_CLUSTERED shutdown complete.

@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<component name="org.qualitified.addons.operation.callchatbot">
+
+  <extension point="operations" target="org.nuxeo.ecm.core.operation.OperationServiceComponent">
+    <operation class="org.qualitified.addons.CallChatbot"/>
+    <operation class="org.qualitified.addons.SendFileToChatbot"/>
+  </extension>
+
+</component>

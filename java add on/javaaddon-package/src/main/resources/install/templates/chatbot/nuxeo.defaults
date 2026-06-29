@@ -1,0 +1,9 @@
+## Edit this file to customize your configuration ##
+#chatbot.target=
+
+chatbot.url=http://localhost:8002
+
+# Set list of templates to include, comma separated values.
+nuxeo.template.includes=common
+
+# org.nuxeo.ecm.instance.description=Nuxeo ECM customized with chatbot

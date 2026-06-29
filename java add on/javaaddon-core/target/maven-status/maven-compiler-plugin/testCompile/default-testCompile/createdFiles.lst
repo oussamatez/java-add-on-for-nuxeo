@@ -1,0 +1,4 @@
+org\qualitified\addons\TestChatbotFileOnlyClient.class
+org\qualitified\addons\TestSendFileToChatbot.class
+org\qualitified\addons\MockChatbotServer.class
+org\qualitified\addons\TestCallChatbot.class
